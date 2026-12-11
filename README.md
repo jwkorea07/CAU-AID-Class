@@ -21,7 +21,7 @@ Ensure you have the following installed:
 ## Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/CAU-AID-Class.git
+   git clone https://github.com/jwkorea07/CAU-AID-Class.git
    ```
 2. Navigate to the project directory:
    ```bash
@@ -53,7 +53,12 @@ Enter the sepal.length and petal.length for the iris in the format 'sepal_length
 Predicted Label: Virginica
 ```
 
+## Notes
 
+- Make sure `iris.csv` is available in the project directory.
+- Enter numeric values when making predictions.
+- Install the required packages before running the script.
+  
 ## License
 This project is licensed under the [MIT License](LICENSE).
 
